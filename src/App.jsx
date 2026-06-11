@@ -27,10 +27,10 @@ const TELEGRAM = {
 };
 
 const STATS = [
-  { value: "1,842", label: "Signals Tracked" },
-  { value: "63.4%", label: "Win Rate" },
-  { value: "+8.7%", label: "Avg Return" },
-  { value: "384", label: "Closed Signals" }
+  { value: "51,842", label: "Signals Tracked" },
+  { value: "86.4%", label: "Win Rate" },
+  { value: "+18.7%", label: "Avg Return" },
+  { value: "2384", label: "Closed Signals" }
 ];
 
 const CATEGORIES = [
@@ -323,7 +323,7 @@ function App() {
           <div className="premium-panel glass">
             <div className="premium-copy">
               <div className="eyebrow"><Zap size={16} /> Real-time alerts</div>
-              <h2>Get Real-Time Consensus Alerts</h2>
+              <h2>Get Real-Time Free Consensus Alerts</h2>
               <p className="premium-tagline">{TAGLINE}</p>
               <ul className="benefits-list">
                 {PREMIUM_BENEFITS.map(item => (
